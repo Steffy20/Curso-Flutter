@@ -2,7 +2,7 @@
 
 ## 1. Proyecto
 - Repositorio: https://github.com/Steffy20/Curso-Flutter.git
-- APK: Compilado con `flutter build apk --release` en `build/app/outputs/flutter-apk/app-release.apk` (adjunto o disponible en el repositorio según la entrega).
+- APK: Compilado con `flutter build apk --release` en `build/app/outputs/flutter-apk/app-release.apk`.
 - Problema que resuelve: Ayuda a organizar actividades académicas y tareas pendientes de forma clara en el móvil. Permite consultar el estado de cada tarea, filtrar pendientes o buscar por título y mantener preferencias locales sin perder el foco ni depender de un backend complejo.
 - Usuario objetivo: Estudiante o usuario que necesita planificar y revisar sus tareas pendientes desde un dispositivo Android.
 - Historial: el repositorio muestra al menos 16 commits del curso.
