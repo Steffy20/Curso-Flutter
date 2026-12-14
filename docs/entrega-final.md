@@ -9,8 +9,11 @@
 
 ## 2. Resultado de la aplicación
 ![Listado remoto de tareas] ![alt text](capturas/01-lista.jpeg)
+
 ![Detalle de una tarea]![alt text](capturas/02-detalle.jpeg)
+
 ![Formulario y validación] ![alt text](capturas/03-formulario.jpeg)
+
 ![Error recuperable y Reintentar] ![alt text](capturas/04-error.jpeg)
 
 - `capturas/01-lista.png`: Muestra el listado de tareas de TaskFlow junto con los controles de búsqueda, filtro de pendientes y acceso a configuración.
