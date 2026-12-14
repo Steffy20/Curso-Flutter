@@ -8,10 +8,10 @@
 - Historial: el repositorio muestra al menos 16 commits del curso.
 
 ## 2. Resultado de la aplicación
-![Listado remoto de tareas](capturas/01-lista.png)
-![Detalle de una tarea](capturas/02-detalle.png)
-![Formulario y validación](capturas/03-formulario.png)
-![Error recuperable y Reintentar](capturas/04-error.png)
+![Listado remoto de tareas](taskflow/docs/capturas/01-lista.jpeg)
+![Detalle de una tarea](taskflow/docs/capturas/02-detalle.jpeg)
+![Formulario y validación](taskflow/docs/capturas/03-formulario.jpeg)
+![Error recuperable y Reintentar](taskflow/docs/capturas/04-error.jpeg)
 
 - `capturas/01-lista.png`: Muestra el listado de tareas de TaskFlow junto con los controles de búsqueda, filtro de pendientes y acceso a configuración.
 - `capturas/02-detalle.png`: Muestra el detalle de una tarea seleccionada con su información principal y acciones disponibles sobre la tarea.
